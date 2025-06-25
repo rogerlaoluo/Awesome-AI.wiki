@@ -35,6 +35,7 @@ https://github.com/unit-mesh/unit-minions
 | 工具| 简介 |
 | --- | --- |
 | [AI Git Commit](https://github.com/zdt1013/ai-git-commiter/) | 基于AI大模型的Git Commit自动生成的VSCode插件。它可以帮助您根据代码变更自动生成高质量的Commit消息，提高开发效率。 |
+| [AI Auto Commit](https://github.com/wxt2rr/ai-auto-commit-idea-plugin) | AI 自动编写 Git 提交日志的 IntelliJ IDEA 插件 告别手动编写提交日志的繁琐！|
 
 
 ## AI 代码审查
