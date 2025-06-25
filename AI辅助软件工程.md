@@ -8,6 +8,9 @@ https://github.com/Huterox/auto-dev-ops-oups
 - AI研发提效: 构建AI辅助编码助手
 https://github.com/unit-mesh/build-your-ai-coding-assistant
 
+- AI 研发提效研究：自己动手训练 LoRA
+https://github.com/unit-mesh/unit-minions
+
 # AI辅助开发
 
 ## AI IDE
