@@ -4,7 +4,7 @@
 
 # AI辅助开发
 
-# AI IDE
+## AI IDE
 | 工具| 简介 |
 | --- | --- |
 | [GitHub Copilot](https://github.com/features/copilot) | AI 辅助编程领域的标杆。由 GitHub 和 OpenAI 共同开发，作为编辑器插件集成到开发环境中，支持 VS Code 和 JetBrains IDE 等主流开发工具。它提供代码补全、智能对话、多文件编辑等功能。2024 年底开放免费套餐。 |
@@ -23,7 +23,7 @@
 | [Tabnine](https://www.tabnine.com/) |编辑器插件，支持 VS Code 和 JetBrains IDE 等。* 定价：基础版（基础的代码补全功能）：免费 |* 定价：个人版（代码建议 + 参考跟踪 + 安全扫描）：免费 |
 
 
-# AI 代码审查
+## AI 代码审查
 | 工具| 简介 |
 | --- | --- |
 | [PR Agent](https://github.com/qodo-ai/pr-agent) | 自动化代码审查助手，帮助开发者快速处理Pull Request   |
