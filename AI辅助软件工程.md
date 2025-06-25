@@ -4,7 +4,7 @@
 
 # AI辅助开发
 
-| IDE工具| 简介 |
+| AI IDE工具| 简介 |
 | --- | --- |
 | [GitHub Copilot](https://github.com/features/copilot) | AI 辅助编程领域的标杆。由 GitHub 和 OpenAI 共同开发，作为编辑器插件集成到开发环境中，支持 VS Code 和 JetBrains IDE 等主流开发工具。它提供代码补全、智能对话、多文件编辑等功能。2024 年底开放免费套餐。 |
 | [Cursor](https://cursor.com/) | AI 辅助编程领域的后起之秀。Cursor 是一款编辑器，基于 VS Code 内核。除了基础的代码补全功能以外，它还提供了批量补全、预测下一步操作、智能对话、多文件编辑等高级功能。|
