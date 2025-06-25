@@ -5,6 +5,9 @@
 - AutoDevOps-oups 是一个基于AI的软件开发自动化解决方案
 https://github.com/Huterox/auto-dev-ops-oups
 
+- AI研发提效: 构建AI辅助编码助手
+https://github.com/unit-mesh/build-your-ai-coding-assistant
+
 # AI辅助开发
 
 ## AI IDE
