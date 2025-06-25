@@ -31,6 +31,11 @@ https://github.com/unit-mesh/unit-minions
 | [Codeium](https://codeium.com/) |编辑器插件，支持 VS Code 和 JetBrains IDE 等。* 定价：个人版（代码建议 + 对话）：免费 |
 | [Tabnine](https://www.tabnine.com/) |编辑器插件，支持 VS Code 和 JetBrains IDE 等。* 定价：基础版（基础的代码补全功能）：免费 |* 定价：个人版（代码建议 + 参考跟踪 + 安全扫描）：免费 |
 
+## AI 代码提交
+| 工具| 简介 |
+| --- | --- |
+| [AI Git Commit](https://github.com/zdt1013/ai-git-commiter/) | 基于AI大模型的Git Commit自动生成的VSCode插件。它可以帮助您根据代码变更自动生成高质量的Commit消息，提高开发效率。 |
+
 
 ## AI 代码审查
 
